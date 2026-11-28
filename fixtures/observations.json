@@ -110,6 +110,13 @@
       8
     ],
     [
+      13,
+      "claim",
+      "u-i",
+      "c8",
+      "set-b"
+    ],
+    [
       14,
       "classify",
       "code",
@@ -120,6 +127,14 @@
       "revoke",
       "u-i",
       "c7"
+    ],
+    [
+      18,
+      "device-observe",
+      "c7",
+      "p1",
+      "sig-a",
+      "active"
     ]
   ],
   "signalSources": {
@@ -132,5 +147,29 @@
   "deliveryPurposes": {
     "local": "repair",
     "external": "triage"
-  }
+  },
+  "worksets": [
+    [
+      "set-a",
+      "c7",
+      "u-i",
+      [
+        [
+          "agent-a",
+          "m1"
+        ]
+      ]
+    ],
+    [
+      "set-b",
+      "c8",
+      "u-i",
+      [
+        [
+          "agent-b",
+          "m1"
+        ]
+      ]
+    ]
+  ]
 }

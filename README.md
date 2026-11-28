@@ -10,6 +10,8 @@ sources 说明各代理的事件 ID 字段及主体键字段。dataRows 合成�
 events 给带时刻的现场处置回执、关联更正和工作集取用证据。原始字段内容为合成别名。
 时段开始含、结束不含。assignment-correction 给资料覆盖的有效时间而不修改已执行记录。原字段保留期限见 rawExpiresAt，可见工作集引用按案件限用。
 
+worksets 依次列工作集编号、案件、申请人和原始记录身份。claim 是受管查看端确认取用的回执。device-observe 是已经下发的旧处置在终端上仍被观察到的状态。
+
 ## 本地读取
 
 使用 Node.js 22.23.4，依赖 Node.js 自带模块。
