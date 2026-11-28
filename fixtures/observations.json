@@ -1,0 +1,136 @@
+{
+  "sources": {
+    "agent-a": [
+      "eventId",
+      "sid"
+    ],
+    "agent-b": [
+      "uid",
+      "device"
+    ]
+  },
+  "dataRows": [
+    [
+      "agent-a",
+      {
+        "eventId": "m1",
+        "sid": "guest-1",
+        "host": "p1",
+        "operator": "fake-a",
+        "code": "rule-4"
+      },
+      4
+    ],
+    [
+      "agent-b",
+      {
+        "uid": "m1",
+        "device": "p2",
+        "operator": "fake-b",
+        "code": "rule-4"
+      },
+      5
+    ],
+    [
+      "agent-a",
+      {
+        "eventId": "m1",
+        "sid": "guest-1",
+        "host": "p1",
+        "operator": "fake-a",
+        "code": "rule-4"
+      },
+      6
+    ]
+  ],
+  "assignments": [
+    [
+      "p1",
+      "hall-a",
+      "guest-1",
+      1,
+      12
+    ],
+    [
+      "p2",
+      "hall-b",
+      "guest-2",
+      1,
+      30
+    ]
+  ],
+  "fieldRules": {
+    "operator": "local-restricted",
+    "code": "case-share",
+    "host": "site-only"
+  },
+  "caseRoles": [
+    [
+      "u-a",
+      "c7",
+      "hall-a",
+      "local"
+    ],
+    [
+      "u-i",
+      "c7",
+      "hall-a",
+      "external"
+    ],
+    [
+      "u-i",
+      "c8",
+      "hall-b",
+      "external"
+    ]
+  ],
+  "events": [
+    [
+      8,
+      "device-action",
+      "c7",
+      "p1",
+      "sig-a",
+      "active"
+    ],
+    [
+      11,
+      "claim",
+      "u-i",
+      "c7",
+      "set-a"
+    ],
+    [
+      12,
+      "assignment-correction",
+      "p1",
+      "hall-a",
+      "guest-2",
+      3,
+      8
+    ],
+    [
+      14,
+      "classify",
+      "code",
+      "local-restricted"
+    ],
+    [
+      16,
+      "revoke",
+      "u-i",
+      "c7"
+    ]
+  ],
+  "signalSources": {
+    "sig-a": [
+      "agent-a",
+      "m1"
+    ]
+  },
+  "rawExpiresAt": 27,
+  "deliveryPurposes": {
+    "local": "repair",
+    "external": "triage"
+  }
+}
